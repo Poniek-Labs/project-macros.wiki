@@ -1,0 +1,1 @@
+(c) 2026 Poniek Labs Canada - All rights reserved - Do not copy or redistribute
